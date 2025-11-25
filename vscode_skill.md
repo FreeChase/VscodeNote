@@ -73,3 +73,15 @@ VS Code 默认的折叠 / 展开快捷键：
 1. “Ctrl+K” 是前缀键：按了 Ctrl+K 后松手，再按下一个按键  
 2. 打开快捷键设置：Ctrl + K Ctrl + S，搜索 fold 进行自定义
 3. 注意，目前存在BUG，折叠文件后，需要重新打开文件再展开，不然一直折叠
+
+## 配置全局宏定义
+
+```bash
+ctrl+shift+P ->
+c/c++ : Edit Configuration（JSON）->
+
+"defines":[
+"xxx"        // xxx即为目标增加宏定义
+]
+
+```
